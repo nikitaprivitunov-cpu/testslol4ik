@@ -1,38 +1,56 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TestHub — проверка GitHub</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      padding: 24px; font-family: system-ui, sans-serif;
-      color: #173b27; background: linear-gradient(135deg, #e8f7d8, #fff8c9);
-    }
-    main {
-      width: min(100%, 560px); padding: 40px; text-align: center;
-      background: rgba(255,255,255,.82); border: 1px solid #cce5a9;
-      border-radius: 24px; box-shadow: 0 18px 50px #315b2920;
-    }
-    .mark { font-size: 48px; }
-    h1 { margin: 12px 0; font-size: clamp(30px, 7vw, 44px); }
-    p { color: #496552; line-height: 1.6; }
-    .status {
-      display: inline-block; margin-top: 16px; padding: 10px 16px;
-      border-radius: 999px; background: #d9f5b5; color: #24552d;
-      font-weight: 700;
-    }
-  </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>testlol4ik — проверь себя</title>
+<style>
+:root{--bg:#10140f;--panel:#1a2118;--panel2:#222c1f;--green:#a6e36a;--yellow:#f4df62;--text:#f4f6ed;--muted:#aab4a1;--line:#35412f}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#26351d 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{max-width:1100px;margin:auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-size:23px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--green)}nav{display:flex;gap:8px;flex-wrap:wrap}
+button{border:0;border-radius:12px;padding:11px 16px;font-weight:750;cursor:pointer;background:var(--green);color:#15200f}button:hover{filter:brightness(1.08);transform:translateY(-1px)}button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}button.yellow{background:var(--yellow);color:#29240b}
+main{max-width:1100px;margin:20px auto;padding:0 24px 70px}.hero{padding:42px 0 34px;display:grid;grid-template-columns:1.35fr .65fr;gap:24px;align-items:center}
+.eyebrow{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.02;letter-spacing:-3px;margin:12px 0 18px}.hero h1 em{font-style:normal;color:var(--yellow)}.hero p{color:var(--muted);max-width:570px;font-size:18px}
+.hero-card{background:linear-gradient(145deg,#283822,#1a2118);border:1px solid #43553a;border-radius:26px;padding:28px;transform:rotate(2deg)}.hero-card .big{font-size:64px;font-weight:900;color:var(--yellow);line-height:1}.hero-card p{font-size:14px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:32px 0 16px}.section-head h2{margin:0;font-size:26px}.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;min-height:210px}.tag{color:var(--green);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1px}.card h3{margin:10px 0 6px;font-size:20px}.card p{margin:0 0 18px;color:var(--muted);font-size:14px}.card button{margin-top:auto;align-self:flex-start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:24px}.hidden{display:none!important}
+.field{display:grid;gap:7px;margin:13px 0}.field label{font-weight:700;font-size:14px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;background:#11170f;color:var(--text);font:inherit}.field textarea{min-height:85px;resize:vertical}
+.option{display:block;width:100%;text-align:left;background:var(--panel2);color:var(--text);border:1px solid var(--line);margin:9px 0;padding:13px 15px;border-radius:12px}.option.selected{border-color:var(--green);background:#2b3c23}
+.progress{height:8px;background:#303b2b;border-radius:20px;overflow:hidden;margin:16px 0}.progress div{height:100%;background:var(--green);width:0}
+footer{text-align:center;color:var(--muted);padding:30px 20px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:22px}.hero-card{transform:none}.cards{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}header{align-items:flex-start;flex-direction:column}main{padding-left:17px;padding-right:17px}}
+</style></head>
 <body>
-  <main>
-    <div class="mark" aria-hidden="true">🌱</div>
-    <h1>GitHub подключён!</h1>
-    <p>Это тестовая страница, которую ChatGPT самостоятельно создал в репозитории testslol4ik.</p>
-    <p>Если ты видишь эту страницу в файле index.html — проверка прошла успешно.</p>
-    <div class="status">✓ Файл создан</div>
-  </main>
-</body>
-</html>
+<header><div class="logo">test<span>lol</span>4ik</div><nav><button class="secondary" onclick="showHome()">Главная</button><button class="secondary" onclick="showCreate()">＋ Создать тест</button></nav></header>
+<main>
+<section id="home">
+<div class="hero"><div><div class="eyebrow">Тестируй знания • играй • узнавай новое</div><h1>А ты точно<br><em>всё знаешь?</em></h1><p>Выбирай тест, отвечай на вопросы и проверь, насколько хорошо ты разбираешься в теме. Или создай собственный тест!</p><button class="yellow" onclick="document.getElementById('catalog').scrollIntoView({behavior:'smooth'})">Выбрать тест ↓</button></div><div class="hero-card"><div class="big">?</div><h2>Твой мозг — твоя суперсила</h2><p>Короткие тесты, интересные вопросы и результат сразу после прохождения.</p></div></div>
+<div class="section-head" id="catalog"><div><div class="eyebrow">Каталог</div><h2>Популярные тесты</h2></div><span class="muted" id="count"></span></div>
+<div class="cards" id="cards"></div>
+</section>
+<section id="create" class="panel hidden"><div class="eyebrow">Конструктор</div><h2>Создай свой тест</h2><p class="muted">Добавь название и вопросы. Для каждого вопроса укажи четыре варианта и номер правильного ответа (от 1 до 4).</p>
+<div class="field"><label>Название теста</label><input id="testTitle" placeholder="Например, Насколько ты знаешь космос?"></div><div class="field"><label>Категория</label><input id="testCategory" placeholder="Общие знания"></div><div id="questionFields"></div><button class="secondary" onclick="addQuestion()">＋ Добавить вопрос</button> <button onclick="saveTest()">Опубликовать тест</button><button class="secondary" onclick="showHome()">Назад</button></section>
+<section id="quiz" class="panel hidden"><div class="eyebrow" id="quizCategory"></div><h2 id="quizTitle"></h2><div class="progress"><div id="progressBar"></div></div><div class="muted" id="questionCount"></div><h3 id="questionText"></h3><div id="answers"></div><button id="nextBtn" onclick="nextQuestion()" disabled>Далее →</button><button class="secondary" onclick="showHome()">Выйти</button></section>
+<section id="result" class="panel hidden"><div class="eyebrow">Результат</div><h2 id="resultTitle">Тест завершён!</h2><div class="hero-card" style="transform:none;margin:18px 0"><div class="big" id="score"></div><p id="resultText"></p></div><button onclick="showHome()">Вернуться к тестам</button></section>
+</main><footer>testlol4ik · Учись, проверяй себя и создавай свои тесты</footer>
+<script>
+const defaults=[
+{title:"Знаток технологий",category:"Технологии",questions:[["Что означает HTML?",["Язык разметки гипертекста","Язык программирования игр","Операционная система","Графический редактор"],0],["Что такое браузер?",["Поисковик","Программа для просмотра сайтов","Язык программирования","Сервер"],1],["Что означает CPU?",["Видеокарта","Оперативная память","Центральный процессор","Жёсткий диск"],2]]},
+{title:"Космический тест",category:"Наука",questions:[["Какая планета ближе всего к Солнцу?",["Венера","Земля","Марс","Меркурий"],3],["Как называется наша галактика?",["Андромеда","Млечный Путь","Сомбреро","Орион"],1],["Сколько планет в Солнечной системе?",["7","8","9","10"],1]]},
+{title:"Общие знания",category:"Эрудиция",questions:[["Сколько будет 9 × 7?",["56","63","72","69"],1],["Столица Японии?",["Пекин","Сеул","Токио","Бангкок"],2],["Какой океан самый большой?",["Атлантический","Индийский","Северный Ледовитый","Тихий"],3]]}
+];
+let tests=[...defaults],current=null,qIndex=0,answers=[];
+function renderCards(){document.getElementById('cards').innerHTML=tests.map((t,i)=>'<article class="card"><div class="tag">'+esc(t.category)+'</div><h3>'+esc(t.title)+'</h3><p>'+t.questions.length+' вопросов · Проверь свои знания</p><button onclick="startQuiz('+i+')">Пройти тест →</button></article>').join('');document.getElementById('count').textContent=tests.length+' теста';}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function hideAll(){['home','create','quiz','result'].forEach(x=>document.getElementById(x).classList.add('hidden'))}
+function showHome(){hideAll();document.getElementById('home').classList.remove('hidden');renderCards()}
+function showCreate(){hideAll();document.getElementById('create').classList.remove('hidden');document.getElementById('questionFields').innerHTML='';addQuestion()}
+function addQuestion(){let n=document.querySelectorAll('.qblock').length+1;let d=document.createElement('div');d.className='qblock panel';d.innerHTML='<h3>Вопрос '+n+'</h3><div class="field"><label>Текст вопроса</label><input class="qtext" placeholder="Твой вопрос"></div>'+[1,2,3,4].map(k=>'<div class="field"><label>Вариант '+k+'</label><input class="opt" placeholder="Ответ '+k+'"></div>').join('')+'<div class="field"><label>Номер правильного ответа (1–4)</label><select class="correct"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>';document.getElementById('questionFields').appendChild(d)}
+function saveTest(){let title=document.getElementById('testTitle').value.trim(),category=document.getElementById('testCategory').value.trim()||'Мои тесты',blocks=[...document.querySelectorAll('.qblock')];if(!title||!blocks.length){alert('Добавь название и хотя бы один вопрос.');return}let qs=[];for(let b of blocks){let q=b.querySelector('.qtext').value.trim(),opts=[...b.querySelectorAll('.opt')].map(x=>x.value.trim());if(!q||opts.some(x=>!x)){alert('Заполни каждый вопрос и все четыре варианта ответа.');return}qs.push([q,opts,Number(b.querySelector('.correct').value)-1])}tests.push({title,category,questions:qs});showHome();alert('Тест опубликован на этой странице!')}
+function startQuiz(i){current=tests[i];qIndex=0;answers=[];hideAll();document.getElementById('quiz').classList.remove('hidden');drawQuestion()}
+function drawQuestion(){let q=current.questions[qIndex];document.getElementById('quizCategory').textContent=current.category;document.getElementById('quizTitle').textContent=current.title;document.getElementById('questionCount').textContent='Вопрос '+(qIndex+1)+' из '+current.questions.length;document.getElementById('progressBar').style.width=(qIndex/current.questions.length*100)+'%';document.getElementById('questionText').textContent=q[0];document.getElementById('answers').innerHTML=q[1].map((a,i)=>'<button class="option" onclick="choose('+i+',this)">'+esc(a)+'</button>').join('');document.getElementById('nextBtn').disabled=true;document.getElementById('nextBtn').textContent=qIndex===current.questions.length-1?'Узнать результат':'Далее →'}
+function choose(i,el){answers[qIndex]=i;document.querySelectorAll('.option').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');document.getElementById('nextBtn').disabled=false}
+function nextQuestion(){if(answers[qIndex]===undefined)return;if(qIndex<current.questions.length-1){qIndex++;drawQuestion()}else{let score=answers.reduce((s,a,i)=>s+(a===current.questions[i][2]?1:0),0);hideAll();document.getElementById('result').classList.remove('hidden');document.getElementById('score').textContent=score+'/'+current.questions.length;document.getElementById('resultText').textContent=score===current.questions.length?'Идеально! Все ответы правильные.':score>=current.questions.length/2?'Хороший результат! Продолжай в том же духе.':'Есть куда расти — попробуй ещё раз!';document.getElementById('progressBar').style.width='100%'}}
+renderCards();
+</script></body></html>
